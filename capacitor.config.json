@@ -1,0 +1,11 @@
+{
+  "appId": "com.mygame.boardquest10",
+  "appName": "BoardQuest 10",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
